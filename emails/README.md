@@ -6,7 +6,7 @@
 | `presentacion-empresas-combinar.html` | El mismo mail con `{{Nombre}}` y `{{Empresa}}`, para mandarlo con YAMM desde una planilla (ver abajo). |
 | `contactos-plantilla.csv` | Columnas de la planilla de contactos para importar en Google Sheets. |
 | `presentacion-empresas-corto.txt` | Versión corta en texto plano (~100 palabras). Para el primer contacto en frío: los mails cortos y sin diseño se parecen a un mail de persona a persona y llegan menos a spam. |
-| `../public/email/` | Logo e imagen del mail. Se publican con el sitio y el mail las toma de `https://airesdelrosario.com.ar/email/...`. |
+| `../public/email/` | Logo, foto e íconos de la firma. Se publican con el sitio y el mail las toma de `https://airesdelrosario.com.ar/email/...`. Los íconos (`icono-*.png`) son de Font Awesome Free 6.7 (licencia CC BY 4.0), pasados a PNG de 48px en el azul de marca `#124f90` sobre fondo blanco: los clientes de correo no muestran SVG. |
 
 ## Antes del primer envío
 
