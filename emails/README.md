@@ -11,7 +11,7 @@
 ## Antes del primer envío
 
 1. **Publicar el sitio** con la carpeta `public/email/`. Hasta que esté online, las imágenes del mail no cargan.
-2. Reemplazar los marcadores: `[Nombre]`, `[Empresa]`, `[Tu nombre]`, `[Cargo]`.
+2. Reemplazar los marcadores `[Nombre]` y `[Empresa]`. La firma es siempre la de Gonzalo Arroyo y ya viene puesta.
 3. Mandarse una prueba a una cuenta de Gmail y otra de Outlook/Hotmail, y abrirla también en el celular.
 
 ## Cómo mandarlo desde Gmail
@@ -28,7 +28,7 @@ Gmail conserva las tablas, los colores y las imágenes porque todos los estilos 
 Para no reemplazar el nombre a mano en cada mail. Usa YAMM (Yet Another Mail Merge), un complemento gratuito de Google Sheets; el plan gratis manda hasta 20 mails por día.
 
 1. En Google Sheets: **Archivo → Importar** `contactos-plantilla.csv`, borrar la fila de ejemplo y cargar los contactos. **Cada fila tiene que tener `Nombre` y `Empresa`**: si una celda queda vacía, el mail sale con "Hola, :".
-2. Abrir `presentacion-empresas-combinar.html` en Chrome, copiar todo y pegarlo en un **borrador** de Gmail. Completar `[Tu nombre]` y `[Cargo]` (son fijos). En el asunto también se puede usar `{{Empresa}}`.
+2. Abrir `presentacion-empresas-combinar.html` en Chrome, copiar todo y pegarlo en un **borrador** de Gmail. En el asunto también se puede usar `{{Empresa}}`.
 3. En la planilla: **Extensiones → Complementos → Descargar complementos**, instalar *Yet Another Mail Merge*.
 4. **Extensiones → Yet Another Mail Merge → Start Mail Merge**, elegir el borrador.
 5. Mandarse primero el **mail de prueba** que ofrece YAMM y revisar que el nombre y la empresa aparezcan bien.
