@@ -6,12 +6,12 @@
 | `presentacion-empresas-combinar.html` | El mismo mail con `{{Nombre}}` y `{{Empresa}}`, para mandarlo con YAMM desde una planilla (ver abajo). |
 | `contactos-plantilla.csv` | Columnas de la planilla de contactos para importar en Google Sheets. |
 | `presentacion-empresas-corto.txt` | Versión corta en texto plano (~100 palabras). Para el primer contacto en frío: los mails cortos y sin diseño se parecen a un mail de persona a persona y llegan menos a spam. |
-| `../public/email/` | Logo e imagen del mail. Se publican con el sitio y el mail las toma de `https://airesdelrosario.com.ar/email/...`. |
+| `../public/email/` | Logo, foto e íconos de la firma. Se publican con el sitio y el mail las toma de `https://airesdelrosario.com.ar/email/...`. Los íconos (`icono-*.png`) son de Font Awesome Free 6.7 (licencia CC BY 4.0), pasados a PNG de 48px en el azul de marca `#124f90` sobre fondo blanco: los clientes de correo no muestran SVG. |
 
 ## Antes del primer envío
 
 1. **Publicar el sitio** con la carpeta `public/email/`. Hasta que esté online, las imágenes del mail no cargan.
-2. Reemplazar los marcadores: `[Nombre]`, `[Empresa]`, `[Tu nombre]`, `[Cargo]`.
+2. Reemplazar los marcadores `[Nombre]` y `[Empresa]`. La firma es siempre la de Gonzalo Arroyo y ya viene puesta.
 3. Mandarse una prueba a una cuenta de Gmail y otra de Outlook/Hotmail, y abrirla también en el celular.
 
 ## Cómo mandarlo desde Gmail
@@ -28,7 +28,7 @@ Gmail conserva las tablas, los colores y las imágenes porque todos los estilos 
 Para no reemplazar el nombre a mano en cada mail. Usa YAMM (Yet Another Mail Merge), un complemento gratuito de Google Sheets; el plan gratis manda hasta 20 mails por día.
 
 1. En Google Sheets: **Archivo → Importar** `contactos-plantilla.csv`, borrar la fila de ejemplo y cargar los contactos. **Cada fila tiene que tener `Nombre` y `Empresa`**: si una celda queda vacía, el mail sale con "Hola, :".
-2. Abrir `presentacion-empresas-combinar.html` en Chrome, copiar todo y pegarlo en un **borrador** de Gmail. Completar `[Tu nombre]` y `[Cargo]` (son fijos). En el asunto también se puede usar `{{Empresa}}`.
+2. Abrir `presentacion-empresas-combinar.html` en Chrome, copiar todo y pegarlo en un **borrador** de Gmail. En el asunto también se puede usar `{{Empresa}}`.
 3. En la planilla: **Extensiones → Complementos → Descargar complementos**, instalar *Yet Another Mail Merge*.
 4. **Extensiones → Yet Another Mail Merge → Start Mail Merge**, elegir el borrador.
 5. Mandarse primero el **mail de prueba** que ofrece YAMM y revisar que el nombre y la empresa aparezcan bien.
